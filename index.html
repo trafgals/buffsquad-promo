@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Buff Squad — 30s Promo Trailer (buffsquad.uk)</title>
+    <meta name="description" content="Buff Squad: a 4-player rhythm beat-'em-up, free to play in your browser at buffsquad.uk." />
+    <meta property="og:title" content="Buff Squad — 30s Promo Trailer" />
+    <meta property="og:description" content="Beat-'em-up meets rhythm game. 15 genres, 12 stages, up to 4-player co-op. Free to play in your browser at buffsquad.uk." />
+    <meta property="og:type" content="video.other" />
+    <meta property="og:image" content="https://trafgals.github.io/buffsquad-promo/poster.jpg" />
+    <meta property="og:video" content="https://trafgals.github.io/buffsquad-promo/buffsquad_promo_30s.mp4" />
+    <meta property="og:video:type" content="video/mp4" />
+    <meta property="og:video:width" content="1920" />
+    <meta property="og:video:height" content="1080" />
+    <style>
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      body {
+        min-height: 100vh;
+        background:
+          radial-gradient(ellipse 50% 45% at 15% 15%, rgba(0, 229, 255, 0.16), transparent 70%),
+          radial-gradient(ellipse 50% 45% at 85% 85%, rgba(255, 42, 133, 0.18), transparent 70%),
+          #060710;
+        color: #eef4ff;
+        font-family: "Segoe UI", "Trebuchet MS", system-ui, sans-serif;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 32px 20px;
+        gap: 24px;
+      }
+      header { text-align: center; }
+      h1 {
+        font-size: clamp(2rem, 5vw, 3.2rem);
+        font-weight: 900;
+        font-style: italic;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        background: linear-gradient(180deg, #ffffff 0%, #c8f7ff 50%, #00e5ff 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        filter: drop-shadow(0 0 20px rgba(0, 229, 255, 0.45));
+      }
+      p.sub {
+        margin-top: 8px;
+        color: #ffe066;
+        font-weight: 700;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        font-size: 0.95rem;
+      }
+      .frame {
+        width: min(1120px, 100%);
+        border-radius: 16px;
+        overflow: hidden;
+        border: 2px solid rgba(0, 229, 255, 0.5);
+        box-shadow: 0 0 40px rgba(0, 229, 255, 0.2), 0 18px 48px rgba(0, 0, 0, 0.75);
+        background: #000;
+      }
+      video {
+        display: block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 9;
+      }
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 14px;
+        justify-content: center;
+      }
+      a.btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 13px 28px;
+        border-radius: 10px;
+        font-weight: 800;
+        letter-spacing: 1.2px;
+        text-transform: uppercase;
+        text-decoration: none;
+        font-size: 0.95rem;
+        transition: transform 0.15s ease, box-shadow 0.15s ease;
+      }
+      a.btn:hover { transform: translateY(-2px); }
+      a.btn.primary {
+        background: linear-gradient(135deg, #ff2a85, #7c1fff);
+        color: #fff;
+        box-shadow: 0 0 24px rgba(255, 42, 133, 0.5);
+      }
+      a.btn.secondary {
+        background: rgba(14, 20, 40, 0.9);
+        color: #eef8ff;
+        border: 1.5px solid rgba(0, 229, 255, 0.6);
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Buff Squad</h1>
+      <p class="sub">Beat-'em-up × Rhythm Game · Free to play in your browser</p>
+    </header>
+    <div class="frame">
+      <video controls playsinline preload="metadata" poster="./poster.jpg">
+        <source src="./buffsquad_promo_30s.mp4" type="video/mp4" />
+      </video>
+    </div>
+    <div class="actions">
+      <a class="btn primary" href="https://buffsquad.uk" target="_blank" rel="noopener">Play Free at buffsquad.uk</a>
+      <a class="btn secondary" href="./buffsquad_promo_30s.mp4" download="buffsquad_promo_30s.mp4">Download MP4 (1080p60 · 38.5 MB)</a>
+    </div>
+  </body>
+</html>
